@@ -9,10 +9,10 @@
 - **Real-world thinking:** I design around how people actually use a system, across roles from customer to support staff to admin.
 
 #### Tech I work with
-**Languages:** Java · JavaScript · SQL · HTML · CSS
-**Backend:** Spring Boot · Spring MVC · Spring Data JPA · Hibernate · REST APIs
-**Data:** MySQL · Flyway
-**Testing & tools:** JUnit · MockMvc · Maven · Git · GitHub Actions · Docker · IntelliJ IDEA
+- **Languages:** Java · JavaScript · SQL · HTML · CSS
+- **Backend:** Spring Boot · Spring MVC · Spring Data JPA · Hibernate · REST APIs
+- **Data:** MySQL · Flyway
+- **Testing & tools:** JUnit · MockMvc · Maven · Git · GitHub Actions · Docker · IntelliJ IDEA
 
 #### Featured project
 **[WebDisplay](https://github.com/sathviksuhas7/WebDisplay)**: a security-first internet banking platform with five role-based dashboards, scam prevention, trusted-person approvals, two-step sign-in, encrypted document uploads, incident response and hundreds of automated tests, including concurrency and upload-attack tests.
