@@ -15,7 +15,7 @@
 **Testing & tools:** JUnit · MockMvc · Maven · Git · GitHub Actions · Docker · IntelliJ IDEA
 
 #### Featured project
-**[WebDisplay](https://github.com/sathviksuhas7/WebDisplay)**: a security-first internet banking platform with five role-based dashboards, scam prevention, trusted-person approvals, two-step sign-in, encrypted document uploads, incident response and 290 automated tests.
+**[WebDisplay](https://github.com/sathviksuhas7/WebDisplay)**: a security-first internet banking platform with five role-based dashboards, scam prevention, trusted-person approvals, two-step sign-in, encrypted document uploads, incident response and hundreds of automated tests, including concurrency and upload-attack tests.
 
 #### Let's connect
 Have a question about my work or an idea to discuss? Feel free to reach out.
